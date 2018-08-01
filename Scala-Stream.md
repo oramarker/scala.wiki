@@ -17,7 +17,14 @@ val sFromList= List(1,2,3).toStream
 // 4. Infinite stream
 def inifiniteNumberStream(number: Int): Stream[Int] = Stream.cons(number, inifiniteNumberStream(number + 1))
 val first20 = inifiniteNumberStream(1).take(20)
-
+// 5. From iterate function : Stream.iterate(x:T)(T=>T)
+def sFromiterate:Stream[Int] = Stream.iterate(0)(x=>x+1) //
+// 6. From int:from(start:Int,step:Int)
+val sInt = Stream.from(10,-1)
+// 7. Fill
+val count = 10
+val filFun :String =>String = (x:String) => x
+val sFill = Stream.fill(count)(filFun("a"))
 ```
 
 ### Transformation method: action won't trigger any evaluation
