@@ -1,1 +1,2 @@
-[collection hierarchy](https://docs.scala-lang.org/resources/images/collections.png)
+![immutable collection](https://github.com/oramarker/scala/blob/master/collections.immutable.png)
+
