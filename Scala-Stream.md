@@ -28,7 +28,7 @@ val streamGreatThan2 = stream.filter(_ > 2)
 val streamDouble = stream.map( _ * 2)
 val stremFirst3 = stream.take(3)
 ```
-### strict method
+### Strict method
 ```scala
 // size,sum,max
 val total = stream.size
