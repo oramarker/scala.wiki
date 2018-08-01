@@ -1,0 +1,1 @@
+[collection hierarchy](https://docs.scala-lang.org/resources/images/collections.png)
