@@ -3,7 +3,7 @@
 /**
  1. 'Value' is an inner class of 'Enumeration'
  2. 'Value' is also a method of Enumeration that returns a new instance of 'Value' class
- 3. Left, Right in the example below is the 
+ 3. Left, Right in the example below is the instance of Enumeration.Value
 */
 object Direction extends Enumeration {
   val Left = Value("Left")
